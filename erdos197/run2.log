@@ -1,0 +1,8 @@
+ elements=499 vars=117744 APs=32954 est=0.01GB avail=6.6GB
+ SAT after 40 rounds, 2252745 transitivity clauses, 22s
+ elements=421 vars=73720 APs=22396 est=0.01GB avail=6.6GB
+ SAT after 85 rounds, 2182138 transitivity clauses, 59s
+order_rho1.6_K6_W2.txt
+VALID
+order_rho1.55_K6_W1.txt
+VALID

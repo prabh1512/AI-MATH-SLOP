@@ -1,0 +1,27 @@
+== rho=1.6 K=7 W=2 start 23:17:51
+ elements=1589 vars=1199569 APs=337806 est=0.11GB avail=5.6GB
+  round 5: +200000 (total 1000000) rss=0.85GB
+  round 10: +200000 (total 2000000) rss=0.97GB
+  round 15: +200000 (total 3000000) rss=0.89GB
+  round 20: +200000 (total 4000000) rss=0.94GB
+  round 25: +200000 (total 5000000) rss=1.12GB
+  round 30: +200000 (total 6000000) rss=1.19GB
+  round 35: +200000 (total 7000000) rss=1.32GB
+  round 40: +200000 (total 8000000) rss=1.39GB
+  round 45: +200000 (total 9000000) rss=1.52GB
+  round 50: +200000 (total 10000000) rss=1.64GB
+  round 55: +200000 (total 11000000) rss=1.86GB
+  round 60: +200000 (total 12000000) rss=1.90GB
+  round 65: +200000 (total 13000000) rss=2.08GB
+  round 70: +200000 (total 14000000) rss=2.16GB
+  round 75: +200000 (total 15000000) rss=2.27GB
+  round 80: +200000 (total 16000000) rss=2.33GB
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+exit 134
+== rho=1.55 K=7 W=1 start 23:33:49
+ elements=1297 vars=704878 APs=215442 est=0.07GB avail=6.9GB
+  round 5: +200000 (total 1000000) rss=0.52GB
+  round 10: +200000 (total 2000000) rss=0.63GB
+  round 15: +200000 (total 3000000) rss=0.72GB
+exit 143
